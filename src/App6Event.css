@@ -1,0 +1,52 @@
+.App6{
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+}
+
+.App6.light {
+    background-color: #f8f9fa;
+    color:#333;
+}
+
+.App6.dark {
+    background-color: #333;
+    color:#f8f9fa;
+}
+
+h1{
+    font-family: Arial,  sans-serif;
+}
+
+p{
+    font-size: 24px;
+}
+
+button{
+    padding: 10px20px;
+    font-size: 16px;
+    margin: 5px;
+    border:none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:nth-child(1){
+    background-color: #28a745;
+}
+button:nth-child(1):hover {
+    background-color: #218838;
+}
+button:nth-child(2){
+    background-color: #dc3545;
+}
+button:nth-child(2):hover {
+    background-color: #c82333;
+}
+button:nth-child(3) {
+    background-color: #007bff;
+}
+button:nth-child(3):hover {
+    background-color: #0056b3;
+}

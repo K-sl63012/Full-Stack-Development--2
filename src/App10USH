@@ -1,0 +1,45 @@
+import React, {useState} from 'react';
+function App10USH {
+
+    const[username, setUsername]=useState("");
+    const[error, setError]=useState("");
+
+    const updateName=(e)=>{
+        setUsername(e.target.value);
+    }
+
+const validateName=(e)=>{
+    if(username===""|| username===null)
+    {
+        setError("Name should not be Blank")
+    }
+        else if(username.length<4)
+        {
+            setError("UserName should more than 4 characters")
+        }
+        else if(username.length>8)
+        {
+          setError("UserName should be less than 8 characters")
+        }
+
+        else()
+        {
+         setError("Valid User Name")
+        }
+
+    return(
+        <div>
+
+        <label htmlFor='username'>Username</label>
+        <input type='text' name='username' value={username}onChange={updateName}/>
+
+        <span style={{color:"red"}}>{error}</span>   <br />
+        <button onClick={validateName}>ValidateName</button>
+        </div>
+    )
+        }    
+    }
+
+export default App10USH;
+    
+
